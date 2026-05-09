@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <meta charset="UTF-8">
+    <title>Моё Flask Приложение</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+    <h1>Добро пожаловать на мой сайт!</h1>
+    <p>Это базовое веб-приложение на Flask с кастомной стилизацией и изображением.</p>
+    <img src="{{ url_for('static', filename='300.jpg') }}" alt="Приветственное изображение">
+</body>
+</html>
